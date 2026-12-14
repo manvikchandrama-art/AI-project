@@ -1,3 +1,2 @@
 streamlit
-python -m streamlit run app.py
-source /workspaces/297670079/pixle__game/.venv/bin/activate
+
