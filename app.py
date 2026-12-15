@@ -3,7 +3,7 @@ import streamlit as st
 from games.number_battle import render_game as render_number_battle
 from games.tic_tac_toe import render_game
 from games.rock_paper_scissors import render_game as render_rps
-
+from games.car_racing import render_game as render_car_racing
 st.set_page_config(
     page_title="PIXEL ARCADE",
     page_icon="👾",
@@ -23,6 +23,7 @@ selected_game = st.sidebar.selectbox(
         "Tic-Tac-Toe",
         "Rock Paper Scissors",
         "Number Battle",
+        "Car Racing",
     ]
 )
 
@@ -45,6 +46,10 @@ elif selected_game == "Rock Paper Scissors":
 elif selected_game == "Number Battle":
 
     render_number_battle()
+    
+elif selected_game == "Car Racing":
+    
+    render_car_racing()
 
 else:
 
